@@ -1,0 +1,17 @@
+{
+  "name": "Barrkeh Ramadan Planner",
+  "short_name": "Barrkeh Ramadan",
+  "start_url": "./#/home",
+  "display": "standalone",
+  "background_color": "#0A0A0C",
+  "theme_color": "#0A0A0C",
+  "description": "A luxury, interactive Ramadan companion by Barrkeh DigiProducts.",
+  "icons": [
+    {
+      "src": "public/assets/logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

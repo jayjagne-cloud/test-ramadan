@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Barrkeh DigiProducts BD Logo">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#F6E7B5"/>
+      <stop offset="45%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8A6E15"/>
+    </radialGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="blur"/>
+      <feOffset dy="3" result="off"/>
+      <feMerge>
+        <feMergeNode in="off"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#0A0A0C"/>
+  <circle cx="256" cy="256" r="214" fill="none" stroke="url(#g)" stroke-width="14" filter="url(#soft)"/>
+  <circle cx="256" cy="256" r="198" fill="#0A0A0C" stroke="rgba(212,175,55,0.35)" stroke-width="2"/>
+  <text x="256" y="292" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="168" fill="url(#g)" letter-spacing="2">BD</text>
+  <text x="256" y="360" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="26" fill="rgba(246,231,181,0.75)">Barrkeh DigiProducts</text>
+</svg>
